@@ -1,0 +1,30 @@
+# config/targets.yaml
+# ─────────────────────────────────────────────────────────────────────────────
+# Define area guide pages and their competitor equivalents for batch analysis.
+# Run with: python main.py --batch
+# ─────────────────────────────────────────────────────────────────────────────
+
+areas:
+  - name: Dubai Marina
+    our_url: https://yoursite.com/area-guides/dubai-marina
+    competitor_url: https://www.bayut.com/area-guides/dubai-marina/
+
+  - name: Downtown Dubai
+    our_url: https://yoursite.com/area-guides/downtown-dubai
+    competitor_url: https://www.bayut.com/area-guides/downtown-dubai/
+
+  - name: Jumeirah Village Circle
+    our_url: https://yoursite.com/area-guides/jumeirah-village-circle
+    competitor_url: https://www.bayut.com/area-guides/jumeirah-village-circle/
+
+  - name: Business Bay
+    our_url: https://yoursite.com/area-guides/business-bay
+    competitor_url: https://www.bayut.com/area-guides/business-bay/
+
+  - name: Palm Jumeirah
+    our_url: https://yoursite.com/area-guides/palm-jumeirah
+    competitor_url: https://www.bayut.com/area-guides/palm-jumeirah/
+
+  - name: Abu Dhabi City
+    our_url: https://yoursite.com/area-guides/abu-dhabi
+    competitor_url: https://www.bayut.com/area-guides/abu-dhabi/
