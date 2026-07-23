@@ -1,31 +1,42 @@
 # 🏙️ Real Estate SEO AI Agent
 
 <p align="center">
-  <!-- CI & Quality -->
-  <img src="https://img.shields.io/badge/Tests-121%20passed-brightgreen?style=for-the-badge&logo=pytest&logoColor=white"/>
-  <a href="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent"><img src="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent/branch/main/graph/badge.svg"/></a>
-  <img src="https://img.shields.io/badge/Coverage-96%25-brightgreen?style=for-the-badge&logo=codecov&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ruff-passing-red?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/mypy-passing-blue?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-<p align="center">
-  <!-- Stack -->
-  <img src="https://img.shields.io/badge/LangGraph-0.2+-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Playwright-1.44+-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude%203.5-Sonnet-6B46C1?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=for-the-badge&logo=pydantic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BeautifulSoup-4.12-orange?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
-<p align="center">
-  <!-- Meta -->
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Version-1.0.0-informational?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Made%20by-MrBoyard7-black?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent/actions/workflows/ci.yml">
+    <img src="https://github.com/MrBoyard7/real-estate-seo-ai-agent/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"/>
+  </a>
+  <a href="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent">
+    <img src="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent/branch/main/graph/badge.svg" alt="codecov"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/MrBoyard7/real-estate-seo-ai-agent?style=flat&label=License&color=yellow" alt="License MIT"/>
+  </a>
+  <a href="https://www.python.org/">
+    <img src="https://img.shields.io/badge/python-3.12%2B-blue?style=flat&logo=python&logoColor=white" alt="Python 3.12+"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/badge/code%20style-ruff-red?style=flat&logo=python&logoColor=white" alt="code style ruff"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/badge/mypy-passing-2A6DB2?style=flat&logo=python&logoColor=white" alt="mypy"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent">
+    <img src="https://img.shields.io/badge/LangGraph-0.2%2B-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangGraph"/>
+  </a>
+  <a href="https://www.anthropic.com/">
+    <img src="https://img.shields.io/badge/Claude%203.5-Sonnet-6B46C1?style=flat&logo=anthropic&logoColor=white" alt="Claude 3.5 Sonnet"/>
+  </a>
+  <a href="https://docs.pydantic.dev/">
+    <img src="https://img.shields.io/badge/Pydantic-v2-E92063?style=flat&logo=pydantic&logoColor=white" alt="Pydantic v2"/>
+  </a>
+  <a href="https://playwright.dev/">
+    <img src="https://img.shields.io/badge/Playwright-1.44%2B-2EAD33?style=flat&logo=playwright&logoColor=white" alt="Playwright"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent/issues">
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat" alt="PRs Welcome"/>
+  </a>
+  <a href="https://github.com/MrBoyard7/real-estate-seo-ai-agent">
+    <img src="https://img.shields.io/badge/made%20by-MrBoyard7-black?style=flat&logo=github&logoColor=white" alt="Made by MrBoyard7"/>
+  </a>
 </p>
 
 > **An autonomous AI agent that crawls, analyzes, and generates actionable SEO recommendations for real estate area guide pages — powered by LangGraph and Claude 3.5 Sonnet.**
@@ -99,7 +110,7 @@ This is not a simple scraper. It is a **stateful AI agent** built with LangGraph
 - 📝 **Prioritized recommendations** with estimated SEO impact (High/Medium/Low)
 - 🔄 **Configurable** for any real estate market or website
 - 📦 **Pydantic v2** models throughout for type safety
-- 🧪 **pytest test suite** with fixtures and mocked LLM responses
+- 🧪 **121 tests** with 96% coverage, mocked LLM responses, zero network required
 
 ---
 
@@ -117,15 +128,13 @@ real-estate-seo-ai-agent/
 │
 ├── crawlers/
 │   ├── __init__.py
-│   ├── base_crawler.py       # Abstract async crawler
 │   ├── page_crawler.py       # Main Playwright-based page crawler
 │   └── content_extractor.py  # BeautifulSoup structured content extraction
 │
 ├── analyzers/
 │   ├── __init__.py
 │   ├── content_analyzer.py   # LLM content gap analysis
-│   ├── seo_scorer.py         # 10-factor SEO scoring engine
-│   └── entity_extractor.py   # Named entity and semantic coverage analysis
+│   └── seo_scorer.py         # 10-factor SEO scoring engine
 │
 ├── reporters/
 │   ├── __init__.py
@@ -138,10 +147,7 @@ real-estate-seo-ai-agent/
 │   ├── analysis.py           # ContentGap, SEOScore, Recommendation models
 │   └── report.py             # SEOReport model
 │
-├── prompts/
-│   ├── content_gap.txt       # Prompt: content gap analysis
-│   ├── seo_evaluation.txt    # Prompt: SEO quality evaluation
-│   └── recommendations.txt   # Prompt: actionable recommendations
+├── prompts/                  # LLM prompt templates (versioned)
 │
 ├── config/
 │   ├── __init__.py
@@ -151,19 +157,23 @@ real-estate-seo-ai-agent/
 ├── utils/
 │   ├── __init__.py
 │   ├── logger.py             # Structured logging
-│   ├── retry.py              # Async retry with exponential backoff
-│   └── token_counter.py      # Token usage tracking
+│   └── retry.py              # Async retry with exponential backoff
 │
 ├── tests/
 │   ├── conftest.py
+│   ├── test_agents.py
 │   ├── test_crawler.py
-│   ├── test_analyzer.py
+│   ├── test_main.py
+│   ├── test_mocked.py
+│   ├── test_models.py
+│   ├── test_reporters.py
 │   ├── test_scorer.py
-│   └── test_reporter.py
+│   └── test_utils.py
 │
 ├── examples/
 │   └── dubai_marina_report.md   # Sample output report
 │
+├── .github/workflows/ci.yml  # GitHub Actions CI
 ├── main.py                   # CLI entrypoint
 ├── pyproject.toml
 ├── .env.example
@@ -180,8 +190,15 @@ real-estate-seo-ai-agent/
 git clone https://github.com/MrBoyard7/real-estate-seo-ai-agent.git
 cd real-estate-seo-ai-agent
 
-# Install with pip (requires Python 3.12+)
-pip install -e ".[dev]"
+# Requires Python 3.12+
+python -m venv .venv
+.venv\Scripts\activate  # Windows
+source .venv/bin/activate  # macOS/Linux
+
+pip install pytest pytest-asyncio pytest-cov beautifulsoup4 lxml pydantic \
+  pydantic-settings anthropic langchain langgraph langchain-anthropic \
+  playwright httpx pyyaml typer rich tenacity tiktoken structlog \
+  python-dotenv respx ruff mypy
 
 # Install Playwright browsers
 playwright install chromium
@@ -246,8 +263,7 @@ shallow content on schools and hospitals, and 14 missing internal links.
 
 ### 1. Add a Metro & Transport Section [HIGH — Est. +8pts]
 Bayut has a full section on the Dubai Metro Red Line with station names,
-bus routes, and proximity data. We have none. This is a major content gap
-for search intent around "Dubai Marina transport" and "how to get to Dubai Marina".
+bus routes, and proximity data. We have none.
 
 ### 2. Add FAQ Schema Markup [HIGH — Est. +6pts]
 Bayut has 12 FAQ schema items targeting long-tail questions.
@@ -255,7 +271,6 @@ We have 0 structured FAQ content. Implement JSON-LD FAQ schema.
 
 ### 3. Expand Schools & Education Section [HIGH — Est. +5pts]
 Missing: Emirates International School, Dubai British School, The Winchester School.
-Add a table of nearby schools with distances and curriculum types.
 ```
 
 ---
@@ -357,4 +372,4 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-<p align="center">Built with 🧠 LangGraph · 🤖 Claude 3.5 Sonnet · 🎭 Playwright</p>
+<p align="center">Built with 🧠 LangGraph · 🤖 Claude 3.5 Sonnet · 🎭 Playwright · by <a href="https://github.com/MrBoyard7">MrBoyard7</a></p>
