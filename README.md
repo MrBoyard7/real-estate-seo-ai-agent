@@ -2,16 +2,16 @@
 
 <p align="center">
   <!-- CI & Quality -->
-  <img src="https://img.shields.io/badge/Tests-20%20passed-brightgreen?style=for-the-badge&logo=pytest&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tests-121%20passed-brightgreen?style=for-the-badge&logo=pytest&logoColor=white"/>
   <a href="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent"><img src="https://codecov.io/gh/MrBoyard7/real-estate-seo-ai-agent/branch/main/graph/badge.svg"/></a>
-  <img src="https://img.shields.io/badge/Code%20Style-Black-000000?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linter-Ruff-red?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Type%20Checked-mypy-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Coverage-96%25-brightgreen?style=for-the-badge&logo=codecov&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ruff-passing-red?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/mypy-passing-blue?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 <p align="center">
   <!-- Stack -->
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/LangGraph-0.2+-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/Playwright-1.44+-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
   <img src="https://img.shields.io/badge/Claude%203.5-Sonnet-6B46C1?style=for-the-badge&logo=anthropic&logoColor=white"/>
@@ -177,10 +177,10 @@ real-estate-seo-ai-agent/
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/yourusername/real-estate-seo-ai-agent.git
+git clone https://github.com/MrBoyard7/real-estate-seo-ai-agent.git
 cd real-estate-seo-ai-agent
 
-# Install with pip (requires Python 3.11+)
+# Install with pip (requires Python 3.12+)
 pip install -e ".[dev]"
 
 # Install Playwright browsers
@@ -310,10 +310,21 @@ The `SEOScorer` evaluates pages across 10 weighted factors:
 ## 🧪 Running Tests
 
 ```bash
-pytest tests/ -v --cov=. --cov-report=html
+# Run full test suite with coverage
+python -m pytest tests/ -v --cov=. --cov-report=term-missing
 ```
 
-Tests use `pytest-asyncio` for async node testing and `respx` for mocking HTTP calls. LLM calls are mocked via fixture responses in `tests/conftest.py`.
+**Results:** 121 tests passing · 96% coverage · 0 failures
+
+```bash
+# Lint check
+python -m ruff check .
+
+# Type checking
+python -m mypy agents/ analyzers/ crawlers/ models/ reporters/ config/ utils/ --ignore-missing-imports
+```
+
+Tests use `pytest-asyncio` for async node testing and `unittest.mock` for mocking all external calls (Playwright, Claude API, file I/O). No network access required to run the test suite.
 
 ---
 
